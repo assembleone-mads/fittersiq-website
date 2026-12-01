@@ -128,10 +128,21 @@ nav .btn{padding:12px 20px;font-size:16px;box-shadow:none}
 .more h2{font-size:clamp(28px,3.4vw,44px)}
 .more .sub{margin:10px 0 0;font-size:19px;color:var(--mute)}
 .help{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px;text-align:left}
-.help a{display:flex;flex-direction:column;gap:10px;background:#fff;border:2px solid var(--line);border-radius:24px;padding:30px 28px;color:var(--ink);box-shadow:0 14px 34px rgba(20,36,59,.07);transition:transform .15s,border-color .15s}
+.help a{display:flex;flex-direction:column;gap:14px;background:#fff;border:1px solid var(--line);border-radius:24px;padding:14px 14px 26px;color:var(--ink);box-shadow:0 14px 34px rgba(20,36,59,.07);transition:transform .15s,border-color .15s}
 .help a:hover{border-color:var(--green);transform:translateY(-3px)}
-.help .ic{width:68px;height:68px;border-radius:18px;background:var(--tint);display:grid;place-items:center;margin-bottom:6px}
-.help .ic svg{width:40px;height:40px}
+.help .pic{position:relative;height:210px;border-radius:16px;overflow:hidden;background:var(--soft);border:1px solid var(--line)}
+.help .pic img{width:100%;height:100%;object-fit:cover;display:block}
+.help .pic2 img{object-position:center}
+.help .play{position:absolute;left:50%;top:50%;width:62px;height:62px;margin:-31px 0 0 -31px;border-radius:50%;background:rgba(10,18,31,.72);box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.help .play:after{content:"";position:absolute;left:25px;top:19px;border-left:19px solid #fff;border-top:12px solid transparent;border-bottom:12px solid transparent}
+.help .chip{position:absolute;left:12px;top:12px;text-decoration:none;background:var(--green);color:#fff;font-size:13px;font-weight:800;letter-spacing:.04em;padding:6px 12px;border-radius:99px}
+.help .meta{position:absolute;left:10px;bottom:10px;max-width:60%;padding:9px 12px;border-radius:12px;background:#fff;color:#0a121f;box-shadow:0 2px 10px rgba(10,18,31,.15)}
+.help .meta b{font-size:14px;line-height:1.2}.help .meta small{display:block;font-size:13px;font-weight:600;opacity:.9;margin-top:2px}
+.help .pic3 img{object-position:center 20%}.help .pic:first-child img{object-position:70% center}
+.help .bub{max-width:88%;padding:11px 14px;border-radius:16px;font-size:15px;font-weight:600;line-height:1.35}
+.help .bub.q{background:#fff;border:1px solid var(--line);align-self:flex-start;border-bottom-left-radius:4px}
+.help .bub.a{background:var(--green);color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+.help .hb{padding:0 12px;display:flex;flex-direction:column;gap:8px;flex:1}
 .help b{display:block;font-weight:800;font-size:23px;line-height:1.2;letter-spacing:-.02em}
 .help span{display:block;font-size:17px;color:var(--ink);line-height:1.5}
 .help em{font-style:normal;font-weight:800;font-size:16px;color:var(--green);margin-top:auto;padding-top:6px}
@@ -316,11 +327,20 @@ nav{font-size:17px}
   <div class="morebox">
     <p class="kick">FittersIQ Academy &middot; Better together</p>
     <h2>Learn from other fitters&rsquo; mistakes, not your own.</h2>
-    <p class="sub">FittersIQ is more than software. Learn from the people who do the work, and get help from fitters who have been there.</p>
+    <p class="sub">The FittersIQ Academy is a members&rsquo; community for fitters and carpenters. Watch short lessons, see how other fitters do the job, and ask when you are stuck.</p>
     <div class="help">
-      <a href="https://fittersiq-website.web.app/academy/"><span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="#3f9a22" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="9" width="38" height="26" rx="4"/><path d="M20 16l11 6-11 6z"/><path d="M14 41h20"/></svg></span><b>Learn it hands-on</b><span>Practical video lessons on measuring, planning, installing, tools, materials, customers and using FittersIQ well.</span><em>Watch the lessons &rarr;</em></a>
-      <a href="https://fittersiq-website.web.app/academy/"><span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="#3f9a22" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="17" cy="16" r="6"/><circle cx="33" cy="18" r="5"/><path d="M5 40c0-8 5-13 12-13s12 5 12 13M29 28c6-1 14 2 14 12"/></svg></span><b>Fitters helping fitters</b><span>Ask a question, show a trick, and see finished jobs for ideas and inspiration. Everybody knows something. Nobody knows everything.</span><em>Join in &rarr;</em></a>
-      <a href="mailto:hello@fittersiq.com"><span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="#3f9a22" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10h34v22H23l-9 8v-8H7z"/><path d="M16 19h16M16 25h10"/></svg></span><b>Expert support</b><span>Stuck on something? Our friendly support team will help you get it working.</span><em>Email support &rarr;</em></a>
+      <a href="https://fittersiq-website.web.app/academy/">
+        <div class="pic"><img src="assets/v2/academy-lessons.jpg" alt="A FittersIQ Academy video lesson on a laptop" width="557" height="210"><u class="chip">Video lessons</u></div>
+        <div class="hb"><b>Watch and learn</b><span>Short practical lessons on measuring, planning, installing and using FittersIQ well. Watch them on site, on your phone.</span><em>See the lessons &rarr;</em></div>
+      </a>
+      <a href="https://fittersiq-website.web.app/academy/">
+        <div class="pic pic2"><img src="assets/v2/academy-community.jpg" alt="Fitters talking and sharing tips" width="567" height="200"><u class="chip">Community</u></div>
+        <div class="hb"><b>Fitters helping fitters</b><span>Share a finished job, ask a question, pick up a trick. Everybody knows something. Nobody knows everything.</span><em>Join in &rarr;</em></div>
+      </a>
+      <a href="mailto:hello@fittersiq.com">
+        <div class="pic pic3"><img src="assets/v2/academy-help.jpg" alt="A friendly FittersIQ fitter" width="452" height="258"><u class="chip">Support</u><div class="meta"><b>Send us a photo.</b><small>We&rsquo;ll help you sort it.</small></div></div>
+        <div class="hb"><b>Real help, fast</b><span>Stuck on something? Our friendly support team will help you get it working.</span><em>Ask support &rarr;</em></div>
+      </a>
     </div>
     <a class="btn btn-ghost morebtn" href="https://fittersiq-website.web.app/academy/">Visit the FittersIQ Academy &rarr;</a>
   </div>
