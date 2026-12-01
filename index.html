@@ -58,8 +58,8 @@ nav .btn{padding:12px 20px;font-size:16px;box-shadow:none}
 .phone{flex:none;width:min(240px,34%);border-radius:30px;overflow:hidden;border:6px solid var(--navy);background:var(--navy);box-shadow:0 18px 36px rgba(20,36,59,.25)}
 .phone img{border:0;border-radius:0}
 .measure{display:flex;gap:30px;align-items:center}
-.measure .phone{width:min(300px,42%)}
-.measure .phone img{height:470px;object-fit:cover}
+.measure .phone{width:min(400px,52%)}
+.measure .phone img{height:auto;width:100%}
 .tag{display:inline-block;margin-top:16px;background:var(--tint);color:#2c6f16;padding:10px 16px;border-radius:10px;font-size:15px;font-weight:700}
 .nav2{position:absolute;right:20px;bottom:14px;display:flex;gap:10px}
 .nav2 button{cursor:pointer;border-radius:10px;padding:9px 16px;font-weight:700;font-size:15px;font-family:inherit}
@@ -127,11 +127,14 @@ nav .btn{padding:12px 20px;font-size:16px;box-shadow:none}
 .more{text-align:center}
 .more h2{font-size:clamp(28px,3.4vw,44px)}
 .more .sub{margin:10px 0 0;font-size:19px;color:var(--mute)}
-.help{display:grid;grid-template-columns:repeat(3,1fr);background:var(--navy);border-radius:22px;padding:30px 14px;margin-top:34px;text-align:left}
-.help a{display:block;padding:6px 30px;color:#fff}
-.help a+a{border-left:1px solid rgba(255,255,255,.18)}
-.help b{display:block;font-weight:700;font-size:20px}
-.help span{display:block;margin-top:6px;font-size:16px;color:#dde6f3;line-height:1.5}
+.help{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px;text-align:left}
+.help a{display:flex;flex-direction:column;gap:10px;background:#fff;border:2px solid var(--line);border-radius:24px;padding:30px 28px;color:var(--ink);box-shadow:0 14px 34px rgba(20,36,59,.07);transition:transform .15s,border-color .15s}
+.help a:hover{border-color:var(--green);transform:translateY(-3px)}
+.help .ic{width:68px;height:68px;border-radius:18px;background:var(--tint);display:grid;place-items:center;margin-bottom:6px}
+.help .ic svg{width:40px;height:40px}
+.help b{display:block;font-weight:800;font-size:23px;line-height:1.2;letter-spacing:-.02em}
+.help span{display:block;font-size:17px;color:var(--ink);line-height:1.5}
+.help em{font-style:normal;font-weight:800;font-size:16px;color:var(--green);margin-top:auto;padding-top:6px}
 
 /* footer */
 footer .shell{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px;padding-bottom:36px;margin-top:44px}
@@ -165,22 +168,25 @@ section.s{margin-top:64px}
   .step{font-size:17.5px;padding:11px 14px}
   .cta .btn{display:block}
   .phones,.measure{flex-direction:column}
-  .measure .phone{width:min(260px,70%)}
-  .measure .phone img{height:380px}
+  .measure .phone{width:min(300px,82%)}
   .phone{width:min(240px,70%)}
   .panel{padding:16px 14px 70px}
   .plans{grid-template-columns:1fr}
   .plan{padding:30px 24px}
   .price b{font-size:58px}
   .team{flex-direction:column;align-items:flex-start}
-  .help{grid-template-columns:1fr;padding:12px 0}
-  .help a{padding:16px 24px}.help a+a{border-left:0;border-top:1px solid rgba(255,255,255,.18)}
+  .help{grid-template-columns:1fr}
   .band{padding:44px 0 48px;margin-top:44px}
   section.s{margin-top:44px}
   footer .shell{flex-direction:column;align-items:flex-start}
 }
+.morebox{background:var(--soft);border:1px solid var(--line);border-radius:28px;padding:clamp(28px,5vw,60px) clamp(18px,4vw,56px);text-align:center}
+.morebox .kick{margin:0;font-size:14px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#2c6f16}
+.morebox h2{margin:12px auto 0;max-width:20ch;font-size:clamp(28px,3.6vw,46px);line-height:1.1}
+.morebox .sub{max-width:44ch;margin:16px auto 0;font-size:20px}
+.morebtn{margin-top:34px}
 /* one text system: small text is black, a little bigger and heavier, the same everywhere */
-.lead,.panel p,.cad p,.trial li,.trial .go small,.cta small,.pricing .sub,.more .sub,.plan .d,.price span,.plan .t,.plan li,.legal-links,.legal-links button,.help span,.card p,.legal-modal p,.tick{font-weight:600}
+.lead,.panel p,.cad p,.trial li,.trial .go small,.cta small,.pricing .sub,.more .sub,.plan .d,.price span,.plan .t,.plan li,.legal-links,.legal-links button,.card p,.legal-modal p,.tick{font-weight:600}
 .cta small,.trial .go small,.plan .t,.legal-links,.legal-links button{font-size:16px}
 .panel p{font-size:18px}
 .plan li,.plan .d{font-size:19px}
@@ -198,7 +204,7 @@ nav{font-size:17px}
   <a class="logo" href="/"><img src="assets/v2/logo.png" alt="FittersIQ – Plan it. Scan it. Fit it." width="392" height="92"></a>
   <nav aria-label="Main">
     <a href="#pricing">Pricing</a>
-    <a href="/academy/">Academy</a>
+    <a href="https://fittersiq-website.web.app/academy/">Academy</a>
     <a href="https://app.fittersiq.com/signin.html">Sign in</a>
     <a class="btn" href="https://app.fittersiq.com/signup.html">Start free trial</a>
   </nav>
@@ -227,7 +233,7 @@ nav{font-size:17px}
 
     <div class="panel on" id="p1" role="tabpanel" aria-labelledby="t1">
       <div class="measure">
-        <div class="phone"><img src="assets/v2/measure-room.jpg" alt="A room measured on site with FittersIQ Mobile" width="670" height="834"></div>
+        <div class="phone"><img src="assets/v2/measure-room.jpg" alt="A room measured on site with FittersIQ Mobile, showing wall to wall and depth measurements" width="615" height="819"></div>
         <div>
           <h3>Measure on site with FittersIQ Mobile.</h3>
           <p>Take the measurements on your phone, then send them straight back to Studio. Nothing written on scraps of paper.</p>
@@ -306,6 +312,20 @@ nav{font-size:17px}
 </section>
 
 <div class="shell">
+<section class="s more" id="support">
+  <div class="morebox">
+    <p class="kick">FittersIQ Academy &middot; Better together</p>
+    <h2>Learn from other fitters&rsquo; mistakes, not your own.</h2>
+    <p class="sub">FittersIQ is more than software. Learn from the people who do the work, and get help from fitters who have been there.</p>
+    <div class="help">
+      <a href="https://fittersiq-website.web.app/academy/"><span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="#3f9a22" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="9" width="38" height="26" rx="4"/><path d="M20 16l11 6-11 6z"/><path d="M14 41h20"/></svg></span><b>Learn it hands-on</b><span>Practical video lessons on measuring, planning, installing, tools, materials, customers and using FittersIQ well.</span><em>Watch the lessons &rarr;</em></a>
+      <a href="https://fittersiq-website.web.app/academy/"><span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="#3f9a22" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="17" cy="16" r="6"/><circle cx="33" cy="18" r="5"/><path d="M5 40c0-8 5-13 12-13s12 5 12 13M29 28c6-1 14 2 14 12"/></svg></span><b>Fitters helping fitters</b><span>Ask a question, show a trick, and see finished jobs for ideas and inspiration. Everybody knows something. Nobody knows everything.</span><em>Join in &rarr;</em></a>
+      <a href="mailto:hello@fittersiq.com"><span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="#3f9a22" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10h34v22H23l-9 8v-8H7z"/><path d="M16 19h16M16 25h10"/></svg></span><b>Expert support</b><span>Stuck on something? Our friendly support team will help you get it working.</span><em>Email support &rarr;</em></a>
+    </div>
+    <a class="btn btn-ghost morebtn" href="https://fittersiq-website.web.app/academy/">Visit the FittersIQ Academy &rarr;</a>
+  </div>
+</section>
+
 <section class="s">
   <div class="trial">
     <div>
@@ -346,15 +366,7 @@ nav{font-size:17px}
   <div class="team"><div><small>LARGER TEAM</small>Need more devices or more people? We can build the right package for your company.</div><a href="mailto:hello@fittersiq.com">Contact us</a></div>
 </section>
 
-<section class="s more" id="support">
-  <h2>FittersIQ is more than software.</h2>
-  <p class="sub">You are never left on your own with it.</p>
-  <div class="help">
-    <a href="/academy/"><b>FittersIQ Academy</b><span>Step-by-step guides, videos and tips to get the most from FittersIQ.</span></a>
-    <a href="mailto:hello@fittersiq.com"><b>Expert support</b><span>Get help when you need it from our friendly support team.</span></a>
-    <a href="/academy/"><b>Learn from other fitters</b><span>Swap ideas and designs, and get help from people who do the same job.</span></a>
-  </div>
-</section>
+
 </div>
 
 <footer>
