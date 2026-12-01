@@ -42,9 +42,10 @@ nav .btn{padding:12px 20px;font-size:16px;box-shadow:none}
 .cta .btn{font-size:20px;padding:18px 30px}
 .cta small{display:block;margin-top:12px;font-size:14px;font-weight:600;color:#35506f}
 .stage{background:#fff;border-radius:24px;box-shadow:0 30px 60px rgba(20,36,59,.18);border:6px solid #fff;overflow:hidden;position:relative;min-height:760px}
-.chrome{display:flex;align-items:center;gap:8px;padding:12px 20px;background:#eef2f7;border-bottom:1px solid #dbe3ed}
-.chrome i{width:12px;height:12px;border-radius:50%;display:block}
-.chrome b{margin-left:14px;font-size:14px;color:#35506f}
+.chrome{display:flex;align-items:center;gap:14px;padding:10px 20px;background:#eef2f7;border-bottom:1px solid #dbe3ed}
+.chromelogo{height:34px;width:auto;display:block;mix-blend-mode:multiply}
+.chrome .sep{width:1px;height:24px;background:#c9d4e2}
+.chrome b{font-size:15px;font-weight:600;color:#14243b}
 .panel{display:none;padding:20px 22px 74px}
 .panel.on{display:block}
 .panel h3{font-size:clamp(22px,2.4vw,28px)}
@@ -213,7 +214,7 @@ section.s{margin-top:64px}
   </div>
 
   <div class="stage">
-    <div class="chrome"><i style="background:#f06a5f"></i><i style="background:#f5c14f"></i><i style="background:#62c554"></i><b id="stageTitle">FittersIQ Mobile · Measure on site</b></div>
+    <div class="chrome"><img class="chromelogo" src="assets/v2/logo.png" alt="FittersIQ. Plan it. Scan it. Fit it." height="34"><span class="sep"></span><b id="stageTitle">Mobile · Measure on site</b></div>
 
     <div class="panel on" id="p1" role="tabpanel" aria-labelledby="t1">
       <div class="measure">
@@ -236,8 +237,8 @@ section.s{margin-top:64px}
       <h3>Your shopping list and your price, worked out.</h3>
       <p>Every sheet to buy, then materials, markup, labour and VAT added up for your customer.</p>
       <div class="pair">
-        <div><em>Shopping list</em><img src="assets/v2/shopping.jpg" alt="FittersIQ Studio Panel Check shopping list" width="1500" height="659" loading="lazy"></div>
-        <div><em>Customer price</em><img src="assets/v2/estimate.jpg" alt="FittersIQ Studio estimate with suggested customer total" width="1600" height="967" loading="lazy"></div>
+        <div><em>Shopping list</em><img src="assets/v2/shopping.jpg" alt="FittersIQ Studio Panel Check shopping list" width="1500" height="659"></div>
+        <div><em>Customer price</em><img src="assets/v2/estimate.jpg" alt="FittersIQ Studio estimate with suggested customer total" width="1600" height="967"></div>
       </div>
     </div>
 
@@ -245,15 +246,15 @@ section.s{margin-top:64px}
       <h3>Cutting list out. Job to your fitter.</h3>
       <p>A cutting list your supplier can use, then one tap sends the job to your fitter so he can start scanning.</p>
       <div class="pair">
-        <div><em>Cutting list</em><img src="assets/v2/cutting.jpg" alt="FittersIQ Studio cutting list" width="1500" height="781" loading="lazy"></div>
-        <div><em>Send to Mobile</em><img src="assets/v2/send.jpg" alt="FittersIQ Studio job overview with the Send to Mobile button" width="1500" height="409" loading="lazy"></div>
+        <div><em>Cutting list</em><img src="assets/v2/cutting.jpg" alt="FittersIQ Studio cutting list" width="1500" height="781"></div>
+        <div><em>Send to Mobile</em><img src="assets/v2/send.jpg" alt="FittersIQ Studio job overview with the Send to Mobile button" width="1500" height="409"></div>
       </div>
     </div>
 
     <div class="panel" id="p5" role="tabpanel" aria-labelledby="t5">
       <div class="phones">
-        <div class="phone"><img src="assets/v2/scan.jpg" alt="FittersIQ Mobile scanner reading a panel label" width="739" height="1600" loading="lazy"></div>
-        <div class="phone"><img src="assets/v2/find.jpg" alt="FittersIQ Mobile Find Panel showing where the panel goes on the drawing, with a Fitted button" width="739" height="1600" loading="lazy"></div>
+        <div class="phone"><img src="assets/v2/scan.jpg" alt="FittersIQ Mobile scanner reading a panel label" width="739" height="1600"></div>
+        <div class="phone"><img src="assets/v2/find.jpg" alt="FittersIQ Mobile Find Panel showing where the panel goes on the drawing, with a Fitted button" width="739" height="1600"></div>
         <div>
           <h3>Scan the label.<br>See where it goes.</h3>
           <p>The drawing shows the exact position. Tap Fitted and the office sees the job move.</p>
@@ -421,7 +422,7 @@ document.getElementById("legalClose").addEventListener("click",()=>document.getE
 
 <script>
 (function(){
-  var titles={1:'FittersIQ Mobile · Measure on site',2:'FittersIQ Studio · Drawing',3:'FittersIQ Studio · Shopping list and price',4:'FittersIQ Studio · Cutting list and send',5:'FittersIQ Mobile · Scan and fit'};
+  var titles={1:'Mobile · Measure on site',2:'Studio · Drawing',3:'Studio · Shopping list and price',4:'Studio · Cutting list and send',5:'Mobile · Scan and fit'};
   var cur=1,tabs=[].slice.call(document.querySelectorAll('.step'));
   function go(n){
     cur=n;
