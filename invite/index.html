@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>You're invited to FittersIQ</title>
+<meta name="description" content="Plan it. Scan it. Fit it. Come and see how FittersIQ works, and try it free for 30 days.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FittersIQ">
+<meta property="og:title" content="You're invited to FittersIQ">
+<meta property="og:description" content="Plan it. Scan it. Fit it. Tap to open your invitation.">
+<meta property="og:url" content="https://fittersiq.com/invite/">
+<meta property="og:image" content="https://fittersiq.com/invite/preview.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/v2/logo.png">
+</head><body>
+<style>
+:root{--navy:#14243b;--navy2:#1d3354;--green:#3f9a22;--lime:#67c637;--paper:#fbfcfd;--line:#e1e7ef;--soft:#f5f7fa;color-scheme:light}
+*{box-sizing:border-box}
+html{background:#14243b}body{margin:0;min-height:100vh;background:radial-gradient(120% 90% at 50% 0%,#1f3a5f 0%,#14243b 55%,#0e1a2c 100%);color:var(--navy);font-family:Inter,system-ui,sans-serif;padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px));display:flex;align-items:center;justify-content:center}
+.wrap{width:100%;max-width:520px;padding-block:32px;display:flex;flex-direction:column;align-items:center;gap:28px}
+.kicker{font:600 12px/1 "Space Grotesk",Inter,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:#9fb3cf;text-align:center}
+.stage{position:relative;width:100%;aspect-ratio:1.5;perspective:1200px;transition:aspect-ratio .6s ease}
+.env{position:absolute;inset:auto 0 0 0;height:calc(100% / 1);height:66.6%;cursor:pointer;border:0;padding:0;background:none;width:100%;display:block}
+.env:focus-visible{outline:3px solid var(--lime);outline-offset:6px;border-radius:8px}
+.body{position:absolute;inset:0;background:linear-gradient(160deg,#2a4872,#1b3354);border-radius:8px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+.card{position:absolute;left:5%;right:5%;bottom:6%;height:92%;background:var(--paper);border-radius:6px;box-shadow:0 6px 20px rgba(0,0,0,.25);padding:20px 20px 0;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;transition:transform .9s cubic-bezier(.2,.8,.2,1) .35s;z-index:2;overflow:hidden}
+.card img{width:230px;max-width:80%;mix-blend-mode:multiply}
+.card .you{font:600 11px/1 "Space Grotesk",sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--green)}
+.card h1{margin:0;font:700 clamp(20px,5.6vw,28px)/1.15 "Space Grotesk",sans-serif;text-wrap:balance}
+.card p{margin:0;font-size:13.5px;line-height:1.5;color:#4a5b73;max-width:36ch;text-wrap:balance}
+.front{position:absolute;inset:0;z-index:3;pointer-events:none}
+.front svg{width:100%;height:100%;display:block}
+.flap{position:absolute;left:0;right:0;top:0;height:58%;transform-origin:top;transition:transform .7s ease,z-index 0s .35s;z-index:4;transform-style:preserve-3d}
+.flap svg{width:100%;height:100%;display:block;filter:drop-shadow(0 4px 6px rgba(0,0,0,.25))}
+.seal{position:absolute;left:50%;top:58%;width:15%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--lime),var(--green) 70%);box-shadow:0 3px 8px rgba(0,0,0,.4);display:grid;place-items:center;color:#fff;font:700 clamp(10px,3.4vw,16px)/1 "Space Grotesk",sans-serif;z-index:6;transition:opacity .3s}
+.hint{font-size:13px;color:#9fb3cf;display:flex;align-items:center;gap:8px;transition:opacity .3s}
+.hint i{width:8px;height:8px;border-radius:50%;background:var(--lime);animation:p 1.6s infinite}
+@keyframes p{50%{transform:scale(1.8);opacity:.3}}
+.cta{display:none;align-items:center;justify-content:center;gap:10px;background:var(--green);color:#fff;text-decoration:none;font:600 17px/1 "Space Grotesk",sans-serif;padding:18px 34px;border-radius:12px;box-shadow:0 12px 28px -8px rgba(103,198,55,.6);min-height:56px}
+.cta:hover{background:#368a1c}.cta:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.sub{display:none;font-size:12.5px;color:#9fb3cf;text-align:center}
+.open .stage{aspect-ratio:1.05}
+.open .env{height:50%}
+.open .flap{transform:rotateX(180deg);z-index:1}
+.open .card{transform:translateY(-52%);height:128%;z-index:5;bottom:-4%}
+.open .seal,.open .hint{opacity:0;pointer-events:none}
+.open .cta{display:inline-flex;animation:in .6s ease .9s both}
+.open .sub{display:block;animation:in .6s ease 1.1s both}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap">
+<main class="wrap" id="w">
+<div class="kicker">You have an invitation</div>
+<div class="stage">
+<button class="env" id="e" aria-expanded="false" aria-label="Open the invitation">
+<div class="body"></div>
+<div class="card">
+<span class="you">You're invited to</span>
+<img class="big" src="/assets/v2/logo.png" alt="FittersIQ">
+<p>Plan it. Scan it. Fit it. Come and see how it works, and try it free for 30 days.</p>
+</div>
+<div class="front"><svg viewBox="0 0 300 200" preserveAspectRatio="none"><path d="M0 0 L150 112 L300 0 L300 200 L0 200Z" fill="#23406a"/><path d="M0 200 L135 95 L150 106 L165 95 L300 200Z" fill="#1b3354"/></svg></div>
+<div class="flap"><svg viewBox="0 0 300 116" preserveAspectRatio="none"><path d="M0 0 H300 L150 116Z" fill="#2f5385"/></svg></div>
+<div class="seal">IQ</div>
+</button>
+</div>
+<div class="hint" id="h"><i></i>Tap the envelope to open</div>
+<a class="cta" id="c" href="/">Enter FittersIQ &rarr;</a>
+<div class="sub">Taking you in&hellip;</div>
+</main>
+<script>
+var w=document.getElementById('w'),e=document.getElementById('e');
+e.addEventListener('click',function(){if(w.classList.contains('open'))return;w.classList.add('open');e.setAttribute('aria-expanded','true');e.tabIndex=-1;setTimeout(function(){location.href='/'},3600)});
+</script>
+
+</body></html>
