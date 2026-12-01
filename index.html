@@ -201,11 +201,11 @@ section.s{margin-top:64px}
     <h1 id="h1">Scan any panel. See exactly where it goes.</h1>
     <p class="lead">Draw the job, price it, send it to your fitter, then scan each panel on site. Click through a real job.</p>
     <div class="steps" role="tablist" aria-label="How FittersIQ works">
-      <button class="step" role="tab" id="t1" aria-selected="true" aria-controls="p1" data-i="1"><span class="n">1</span>Measure on site &amp; send it to Studio</button>
-      <button class="step" role="tab" id="t2" aria-selected="false" aria-controls="p2" data-i="2"><span class="n">2</span>Design it in your CAD &amp; bring it in</button>
-      <button class="step" role="tab" id="t3" aria-selected="false" aria-controls="p3" data-i="3"><span class="n">3</span>Get your shopping list &amp; price</button>
-      <button class="step" role="tab" id="t4" aria-selected="false" aria-controls="p4" data-i="4"><span class="n">4</span>Cutting list &amp; send it to your fitter</button>
-      <button class="step" role="tab" id="t5" aria-selected="false" aria-controls="p5" data-i="5"><span class="n">5</span>Scan it &amp; fit it</button>
+      <button class="step" role="tab" id="t1" aria-selected="true" aria-controls="p1" data-i="1"><span class="n">1</span>Measure On Site &amp; Send It To Studio</button>
+      <button class="step" role="tab" id="t2" aria-selected="false" aria-controls="p2" data-i="2"><span class="n">2</span>Design It In Your CAD &amp; Bring It In</button>
+      <button class="step" role="tab" id="t3" aria-selected="false" aria-controls="p3" data-i="3"><span class="n">3</span>Get Your Supplier List &amp; Estimate</button>
+      <button class="step" role="tab" id="t4" aria-selected="false" aria-controls="p4" data-i="4"><span class="n">4</span>Cutting List &amp; Send It To Your Fitter</button>
+      <button class="step" role="tab" id="t5" aria-selected="false" aria-controls="p5" data-i="5"><span class="n">5</span>Scan It &amp; Fit It</button>
     </div>
     <div class="cta">
       <a class="btn" href="https://app.fittersiq.com/signup.html">Start free trial – 30 days</a>
@@ -214,7 +214,7 @@ section.s{margin-top:64px}
   </div>
 
   <div class="stage">
-    <div class="chrome"><img class="chromelogo" src="assets/v2/logo.png" alt="FittersIQ. Plan it. Scan it. Fit it." height="34"><span class="sep"></span><b id="stageTitle">Mobile · Measure on site</b></div>
+    <div class="chrome"><img class="chromelogo" src="assets/v2/logo.png" alt="FittersIQ. Plan it. Scan it. Fit it." height="34"><span class="sep"></span><b id="stageTitle">Mobile · Measure On Site</b></div>
 
     <div class="panel on" id="p1" role="tabpanel" aria-labelledby="t1">
       <div class="measure">
@@ -234,11 +234,11 @@ section.s{margin-top:64px}
     </div>
 
     <div class="panel" id="p3" role="tabpanel" aria-labelledby="t3">
-      <h3>Your shopping list and your price, worked out.</h3>
+      <h3>Your supplier list and your estimate, worked out.</h3>
       <p>Every sheet to buy, then materials, markup, labour and VAT added up for your customer.</p>
       <div class="pair">
-        <div><em>Shopping list</em><img src="assets/v2/shopping.jpg" alt="FittersIQ Studio Panel Check shopping list" width="1500" height="659"></div>
-        <div><em>Customer price</em><img src="assets/v2/estimate.jpg" alt="FittersIQ Studio estimate with suggested customer total" width="1600" height="967"></div>
+        <div><em>Supplier list</em><img src="assets/v2/shopping.jpg" alt="FittersIQ Studio Panel Check shopping list" width="1500" height="659"></div>
+        <div><em>Estimate</em><img src="assets/v2/estimate.jpg" alt="FittersIQ Studio estimate with suggested customer total" width="1600" height="967"></div>
       </div>
     </div>
 
@@ -422,7 +422,7 @@ document.getElementById("legalClose").addEventListener("click",()=>document.getE
 
 <script>
 (function(){
-  var titles={1:'Mobile · Measure on site',2:'Studio · Drawing',3:'Studio · Shopping list and price',4:'Studio · Cutting list and send',5:'Mobile · Scan and fit'};
+  var titles={1:'Mobile · Measure On Site',2:'Studio · Drawing',3:'Studio · Supplier List & Estimate',4:'Studio · Cutting List & Send',5:'Mobile · Scan & Fit'};
   var cur=1,tabs=[].slice.call(document.querySelectorAll('.step'));
   function go(n){
     cur=n;
