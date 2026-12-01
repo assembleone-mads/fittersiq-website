@@ -33,8 +33,8 @@ nav .btn{padding:12px 20px;font-size:16px;box-shadow:none}
 .hero h1{font-size:clamp(34px,4.2vw,50px);line-height:1.06}
 .lead{margin:16px 0 0;font-size:19px;color:#35506f}
 .steps{margin:22px 0 0;display:flex;flex-direction:column;gap:8px}
-.step{all:unset;box-sizing:border-box;cursor:pointer;display:flex;gap:14px;align-items:center;border-radius:14px;padding:10px 16px;font-size:17px;font-weight:700;color:var(--navy);border:2px solid var(--line);background:#fff;font-family:inherit;line-height:1.3}
-.step .n{flex:none;width:30px;height:30px;border-radius:50%;background:#9fb3c8;color:#fff;display:grid;place-items:center;font-size:15px}
+.step{all:unset;box-sizing:border-box;cursor:pointer;display:flex;gap:14px;align-items:center;border-radius:14px;padding:12px 16px;font-size:19.5px;font-weight:700;color:var(--navy);border:2px solid var(--line);background:#fff;font-family:inherit;line-height:1.3}
+.step .n{flex:none;width:34px;height:34px;border-radius:50%;background:#9fb3c8;color:#fff;display:grid;place-items:center;font-size:17px}
 .step[aria-selected=true]{border-color:var(--green);background:var(--tint)}
 .step[aria-selected=true] .n{background:var(--green)}
 .step:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
@@ -43,9 +43,9 @@ nav .btn{padding:12px 20px;font-size:16px;box-shadow:none}
 .cta small{display:block;margin-top:12px;font-size:14px;font-weight:600;color:#35506f}
 .stage{background:#fff;border-radius:24px;box-shadow:0 30px 60px rgba(20,36,59,.18);border:6px solid #fff;overflow:hidden;position:relative;min-height:760px}
 .chrome{display:flex;align-items:center;gap:14px;padding:10px 20px;background:#eef2f7;border-bottom:1px solid #dbe3ed}
-.chromelogo{height:34px;width:auto;display:block;mix-blend-mode:multiply}
+.chromelogo{height:40px;width:auto;display:block;mix-blend-mode:multiply}
 .chrome .sep{width:1px;height:24px;background:#c9d4e2}
-.chrome b{font-size:15px;font-weight:600;color:#14243b}
+.chrome b{font-size:18px;font-weight:600;color:#14243b}
 .panel{display:none;padding:20px 22px 74px}
 .panel.on{display:block}
 .panel h3{font-size:clamp(22px,2.4vw,28px)}
@@ -162,7 +162,7 @@ section.s{margin-top:64px}
   nav .btn{padding:10px 14px;font-size:14px}
   .hero{padding-bottom:40px}
   .lead{font-size:17px}
-  .step{font-size:16px;padding:10px 14px}
+  .step{font-size:17.5px;padding:11px 14px}
   .cta .btn{display:block}
   .phones,.measure{flex-direction:column}
   .measure .phone{width:min(260px,70%)}
@@ -203,8 +203,8 @@ section.s{margin-top:64px}
     <div class="steps" role="tablist" aria-label="How FittersIQ works">
       <button class="step" role="tab" id="t1" aria-selected="true" aria-controls="p1" data-i="1"><span class="n">1</span>Measure On Site &amp; Send It To Studio</button>
       <button class="step" role="tab" id="t2" aria-selected="false" aria-controls="p2" data-i="2"><span class="n">2</span>Design It In Your CAD &amp; Bring It In</button>
-      <button class="step" role="tab" id="t3" aria-selected="false" aria-controls="p3" data-i="3"><span class="n">3</span>Get Your Supplier List &amp; Estimate</button>
-      <button class="step" role="tab" id="t4" aria-selected="false" aria-controls="p4" data-i="4"><span class="n">4</span>Cutting List &amp; Send It To Your Fitter</button>
+      <button class="step" role="tab" id="t3" aria-selected="false" aria-controls="p3" data-i="3"><span class="n">3</span>Make A Quick Estimate &amp; Shopping List</button>
+      <button class="step" role="tab" id="t4" aria-selected="false" aria-controls="p4" data-i="4"><span class="n">4</span>Send Your Cutting List To Your Supplier</button>
       <button class="step" role="tab" id="t5" aria-selected="false" aria-controls="p5" data-i="5"><span class="n">5</span>Scan It &amp; Fit It</button>
     </div>
     <div class="cta">
@@ -234,16 +234,16 @@ section.s{margin-top:64px}
     </div>
 
     <div class="panel" id="p3" role="tabpanel" aria-labelledby="t3">
-      <h3>Your supplier list and your estimate, worked out.</h3>
+      <h3>A quick estimate and your shopping list.</h3>
       <p>Every sheet to buy, then materials, markup, labour and VAT added up for your customer.</p>
       <div class="pair">
-        <div><em>Supplier list</em><img src="assets/v2/shopping.jpg" alt="FittersIQ Studio Panel Check shopping list" width="1500" height="659"></div>
+        <div><em>Shopping list</em><img src="assets/v2/shopping.jpg" alt="FittersIQ Studio Panel Check shopping list" width="1500" height="659"></div>
         <div><em>Estimate</em><img src="assets/v2/estimate.jpg" alt="FittersIQ Studio estimate with suggested customer total" width="1600" height="967"></div>
       </div>
     </div>
 
     <div class="panel" id="p4" role="tabpanel" aria-labelledby="t4">
-      <h3>Cutting list out. Job to your fitter.</h3>
+      <h3>Cutting list to your supplier. Job to your fitter.</h3>
       <p>A cutting list your supplier can use, then one tap sends the job to your fitter so he can start scanning.</p>
       <div class="pair">
         <div><em>Cutting list</em><img src="assets/v2/cutting.jpg" alt="FittersIQ Studio cutting list" width="1500" height="781"></div>
@@ -422,7 +422,7 @@ document.getElementById("legalClose").addEventListener("click",()=>document.getE
 
 <script>
 (function(){
-  var titles={1:'Mobile · Measure On Site',2:'Studio · Drawing',3:'Studio · Supplier List & Estimate',4:'Studio · Cutting List & Send',5:'Mobile · Scan & Fit'};
+  var titles={1:'Mobile · Measure On Site',2:'Studio · Drawing',3:'Studio · Quick Estimate & Shopping List',4:'Studio · Cutting List To Supplier',5:'Mobile · Scan & Fit'};
   var cur=1,tabs=[].slice.call(document.querySelectorAll('.step'));
   function go(n){
     cur=n;
