@@ -128,8 +128,8 @@ nav .btn{padding:12px 20px;font-size:16px;box-shadow:none}
 .more h2{font-size:clamp(28px,3.4vw,44px)}
 .more .sub{margin:10px 0 0;font-size:19px;color:var(--mute)}
 .help{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px;text-align:left}
-.help a{display:flex;flex-direction:column;gap:14px;background:#fff;border:1px solid var(--line);border-radius:24px;padding:14px 14px 26px;color:var(--ink);box-shadow:0 14px 34px rgba(20,36,59,.07);transition:transform .15s,border-color .15s}
-.help a:hover{border-color:var(--green);transform:translateY(-3px)}
+.help .card{display:flex;flex-direction:column;gap:14px;background:#fff;border:1px solid var(--line);border-radius:24px;padding:14px 14px 26px;color:var(--ink);box-shadow:0 14px 34px rgba(20,36,59,.07);transition:transform .15s,border-color .15s}
+
 .help .pic{position:relative;height:210px;border-radius:16px;overflow:hidden;background:var(--soft);border:1px solid var(--line)}
 .help .pic img{width:100%;height:100%;object-fit:cover;display:block}
 .help .pic2 img{object-position:center}
@@ -329,18 +329,18 @@ nav{font-size:17px}
     <h2>Learn from other fitters&rsquo; mistakes, not your own.</h2>
     <p class="sub">The FittersIQ Academy is a members&rsquo; community for fitters and carpenters. Watch short lessons, see how other fitters do the job, and ask when you are stuck.</p>
     <div class="help">
-      <a href="https://fittersiq-website.web.app/academy/">
+      <div class="card">
         <div class="pic"><img src="assets/v2/academy-lessons.jpg" alt="A FittersIQ Academy video lesson on a laptop" width="557" height="210"><u class="chip">Video lessons</u></div>
-        <div class="hb"><b>Watch and learn</b><span>Short practical lessons on measuring, planning, installing and using FittersIQ well. Watch them on site, on your phone.</span><em>See the lessons &rarr;</em></div>
-      </a>
-      <a href="https://fittersiq-website.web.app/academy/">
+        <div class="hb"><b>Watch and learn</b><span>Short practical lessons on measuring, planning, installing and using FittersIQ well. Watch them on site, on your phone.</span></div>
+      </div>
+      <div class="card">
         <div class="pic pic2"><img src="assets/v2/academy-community.jpg" alt="Fitters talking and sharing tips" width="567" height="200"><u class="chip">Community</u></div>
-        <div class="hb"><b>Fitters helping fitters</b><span>Share a finished job, ask a question, pick up a trick. Everybody knows something. Nobody knows everything.</span><em>Join in &rarr;</em></div>
-      </a>
-      <a href="mailto:hello@fittersiq.com">
+        <div class="hb"><b>Fitters helping fitters</b><span>Share a finished job, ask a question, pick up a trick. Everybody knows something. Nobody knows everything.</span></div>
+      </div>
+      <div class="card">
         <div class="pic pic3"><img src="assets/v2/academy-help.jpg" alt="A friendly FittersIQ fitter" width="452" height="258"><u class="chip">Support</u><div class="meta"><b>Send us a photo.</b><small>We&rsquo;ll help you sort it.</small></div></div>
-        <div class="hb"><b>Support from real people</b><span>Stuck on something? Ask us. A real person from the FittersIQ team will help you get it working.</span><em>Ask support &rarr;</em></div>
-      </a>
+        <div class="hb"><b>Support from real people</b><span>Stuck on something? Ask us. A real person from the FittersIQ team will help you get it working.</span></div>
+      </div>
     </div>
     
   </div>
