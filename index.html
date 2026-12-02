@@ -32,21 +32,22 @@ nav .btn{padding:12px 20px;font-size:16px;box-shadow:none}
 .hero{display:grid;grid-template-columns:minmax(0,430px) minmax(0,1fr);gap:48px;padding-top:12px;padding-bottom:60px;align-items:start}
 .hero h1{font-size:clamp(34px,4.2vw,50px);line-height:1.06}
 .lead{margin:16px 0 0;font-size:19px;color:#0e1624}
-.steps{margin:22px 0 0;display:flex;flex-direction:column;gap:8px}
-.step{all:unset;box-sizing:border-box;cursor:pointer;display:flex;gap:14px;align-items:center;border-radius:14px;padding:12px 16px;font-size:19.5px;font-weight:700;color:var(--ink);border:2px solid var(--line);background:#fff;font-family:inherit;line-height:1.3}
-.step .n{flex:none;width:34px;height:34px;border-radius:50%;background:#9fb3c8;color:#fff;display:grid;place-items:center;font-size:17px}
-.step[aria-selected=true]{border-color:var(--green);background:var(--tint)}
-.step[aria-selected=true] .n{background:var(--green)}
-.step:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+.steps{display:flex;align-items:center;justify-content:center;gap:10px}
+.step{all:unset;box-sizing:border-box;cursor:pointer;width:48px;height:48px;border-radius:50%;background:#9fb3c8;color:#fff;display:grid;place-items:center;font-size:21px;font-weight:800;font-family:inherit;border:3px solid #fff;box-shadow:0 0 0 2px var(--line)}
+.step[aria-selected=true]{background:var(--green);box-shadow:0 0 0 3px var(--green)}
+.step:focus-visible,.arrow:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+.arrow{all:unset;box-sizing:border-box;cursor:pointer;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-size:20px;font-weight:800;color:var(--ink);background:#fff;border:1px solid #cdd8e6;font-family:inherit}
+.stepbar{position:sticky;bottom:0;z-index:5;box-shadow:0 -8px 18px rgba(20,36,59,.10);padding:12px 12px 14px;background:#eef2f7;border-top:1px solid #dbe3ed;text-align:center}
+.stepname{margin:10px 0 0;font-size:17px;font-weight:700;color:#0e1624}
 .cta{margin-top:24px}
 .cta .btn{font-size:20px;padding:18px 30px}
 .cta small{display:block;margin-top:12px;font-size:14px;font-weight:600;color:#0e1624}
-.stage{background:#fff;border-radius:24px;box-shadow:0 30px 60px rgba(20,36,59,.18);border:6px solid #fff;overflow:hidden;position:relative;min-height:760px}
+.stage{background:#fff;border-radius:24px;box-shadow:0 30px 60px rgba(20,36,59,.18);border:6px solid #fff;overflow:hidden;overflow:clip;position:relative;min-height:760px}
 .chrome{display:flex;align-items:center;gap:14px;padding:10px 20px;background:#eef2f7;border-bottom:1px solid #dbe3ed}
 .chromelogo{height:40px;width:auto;display:block;mix-blend-mode:multiply}
 .chrome .sep{width:1px;height:24px;background:#c9d4e2}
 .chrome b{font-size:18px;font-weight:600;color:#14243b}
-.panel{display:none;padding:20px 22px 74px}
+.panel{display:none;padding:20px 22px 24px}
 .panel.on{display:block}
 .panel h3{font-size:clamp(22px,2.4vw,28px)}
 .panel p{margin:8px 0 14px;font-size:16px;color:#0e1624}
@@ -61,10 +62,6 @@ nav .btn{padding:12px 20px;font-size:16px;box-shadow:none}
 .measure .phone{width:min(400px,52%)}
 .measure .phone img{height:auto;width:100%}
 .tag{display:inline-block;margin-top:16px;background:var(--tint);color:#2c6f16;padding:10px 16px;border-radius:10px;font-size:15px;font-weight:700}
-.nav2{position:absolute;right:20px;bottom:14px;display:flex;gap:10px}
-.nav2 button{cursor:pointer;border-radius:10px;padding:9px 16px;font-weight:700;font-size:15px;font-family:inherit}
-.nav2 .back{border:1px solid #cdd8e6;background:#fff;color:var(--ink)}
-.nav2 .next{border:0;background:var(--green);color:#fff}
 
 /* cad */
 .cad{background:var(--soft);border:1px solid var(--line);border-radius:28px;padding:clamp(24px,4vw,44px) clamp(20px,4.5vw,56px)}
@@ -127,10 +124,10 @@ nav .btn{padding:12px 20px;font-size:16px;box-shadow:none}
 .more{text-align:center}
 .more h2{font-size:clamp(28px,3.4vw,44px)}
 .more .sub{margin:10px 0 0;font-size:19px;color:var(--mute)}
-.help{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px;text-align:left}
+.help{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:34px;text-align:left}
 .help .card{display:flex;flex-direction:column;gap:14px;background:#fff;border:1px solid var(--line);border-radius:24px;padding:14px 14px 26px;color:var(--ink);box-shadow:0 14px 34px rgba(20,36,59,.07);transition:transform .15s,border-color .15s}
 
-.help .pic{position:relative;height:210px;border-radius:16px;overflow:hidden;background:var(--soft);border:1px solid var(--line)}
+.help .pic{position:relative;min-width:0;height:210px;border-radius:16px;overflow:hidden;background:var(--soft);border:1px solid var(--line)}
 .help .pic img{width:100%;height:100%;object-fit:cover;display:block}
 .help .pic2 img{object-position:center}
 .help .play{position:absolute;left:50%;top:50%;width:62px;height:62px;margin:-31px 0 0 -31px;border-radius:50%;background:rgba(10,18,31,.72);box-shadow:0 6px 18px rgba(0,0,0,.3)}
@@ -164,7 +161,9 @@ section.s{margin-top:64px}
 .legal-note{background:#fff5dc;border-radius:10px;padding:12px}
 
 @media(max-width:1100px){
-  .hero{grid-template-columns:1fr;gap:30px}
+  .hero{grid-template-columns:minmax(0,1fr);gap:22px}
+  .herotext{display:contents}
+  .hero h1{order:1}.hero .lead{order:2}.hero .stage{order:3}.hero .cta{order:4;margin-top:0}
   .stage{min-height:0}
   .cards,.ticks{grid-template-columns:1fr}
   .trial{flex-direction:column;align-items:flex-start}
@@ -176,21 +175,24 @@ section.s{margin-top:64px}
   nav .btn{padding:10px 14px;font-size:14px}
   .hero{padding-bottom:40px}
   .lead{font-size:17px}
-  .step{font-size:17.5px;padding:11px 14px}
+  .steps{gap:7px}
+  .step{width:44px;height:44px;font-size:19px}
+  .arrow{width:36px;height:36px}
   .cta .btn{display:block}
   .phones,.measure{flex-direction:column}
   .measure .phone{width:min(300px,82%)}
   .phone{width:min(240px,70%)}
-  .panel{padding:16px 14px 70px}
+  .panel{padding:16px 14px 20px}
   .plans{grid-template-columns:1fr}
   .plan{padding:30px 24px}
   .price b{font-size:58px}
   .team{flex-direction:column;align-items:flex-start}
-  .help{grid-template-columns:1fr}
+  .help{grid-template-columns:minmax(0,1fr)}
   .band{padding:44px 0 48px;margin-top:44px}
   section.s{margin-top:44px}
   footer .shell{flex-direction:column;align-items:flex-start}
 }
+@media(max-width:420px){.steps{gap:5px}.step{width:38px;height:38px;font-size:17px;border-width:2px}.arrow{width:32px;height:32px;font-size:17px}.stepbar{padding-left:6px;padding-right:6px}}
 .morebox{background:var(--soft);border:1px solid var(--line);border-radius:28px;padding:clamp(28px,5vw,60px) clamp(18px,4vw,56px);text-align:center}
 .morebox .kick{margin:0;font-size:14px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#2c6f16}
 .morebox h2{margin:12px auto 0;max-width:20ch;font-size:clamp(28px,3.6vw,46px);line-height:1.1}
@@ -223,16 +225,9 @@ nav{font-size:17px}
 
 <main>
 <section class="shell hero" aria-labelledby="h1">
-  <div>
+  <div class="herotext">
     <h1 id="h1">Scan any panel. See exactly where it goes.</h1>
     <p class="lead">Draw the job, price it, send it to your fitter, then scan each panel on site. Click through a real job.</p>
-    <div class="steps" role="tablist" aria-label="How FittersIQ works">
-      <button class="step" role="tab" id="t1" aria-selected="true" aria-controls="p1" data-i="1"><span class="n">1</span>Measure On Site &amp; Send It To Studio</button>
-      <button class="step" role="tab" id="t2" aria-selected="false" aria-controls="p2" data-i="2"><span class="n">2</span>Design In Your CAD &amp; Bring It Into Studio By Screenshot</button>
-      <button class="step" role="tab" id="t3" aria-selected="false" aria-controls="p3" data-i="3"><span class="n">3</span>Make A Quick Estimate &amp; Shopping List</button>
-      <button class="step" role="tab" id="t4" aria-selected="false" aria-controls="p4" data-i="4"><span class="n">4</span>Send Your Cutting List To Your Supplier</button>
-      <button class="step" role="tab" id="t5" aria-selected="false" aria-controls="p5" data-i="5"><span class="n">5</span>Scan It &amp; Fit It</button>
-    </div>
     <div class="cta">
       <a class="btn" href="https://app.fittersiq.com/signup.html">Start free trial – 30 days</a>
       <small>No charge during the trial &nbsp;·&nbsp; Cancel anytime &nbsp;·&nbsp; From €55/month</small>
@@ -288,7 +283,14 @@ nav{font-size:17px}
       </div>
     </div>
 
-    <div class="nav2"><button class="back" id="back" type="button">&larr; Back</button><button class="next" id="next" type="button">Next &rarr;</button></div>
+    <div class="stepbar">
+      <div class="steps" role="tablist" aria-label="How FittersIQ works">
+        <button class="arrow back" id="back" type="button" aria-label="Previous step">&larr;</button>
+        <button class="step" type="button" role="tab" id="t1" aria-selected="true" aria-controls="p1" aria-label="Step 1: Measure On Site &amp; Send It To Studio" data-i="1">1</button><button class="step" type="button" role="tab" id="t2" aria-selected="false" aria-controls="p2" aria-label="Step 2: Design In Your CAD &amp; Bring It Into Studio By Screenshot" data-i="2">2</button><button class="step" type="button" role="tab" id="t3" aria-selected="false" aria-controls="p3" aria-label="Step 3: Make A Quick Estimate &amp; Shopping List" data-i="3">3</button><button class="step" type="button" role="tab" id="t4" aria-selected="false" aria-controls="p4" aria-label="Step 4: Send Your Cutting List To Your Supplier" data-i="4">4</button><button class="step" type="button" role="tab" id="t5" aria-selected="false" aria-controls="p5" aria-label="Step 5: Scan It &amp; Fit It" data-i="5">5</button>
+        <button class="arrow next" id="next" type="button" aria-label="Next step">&rarr;</button>
+      </div>
+      <p class="stepname" id="stepName" aria-live="polite">Measure On Site &amp; Send It To Studio</p>
+    </div>
   </div>
 </section>
 </main>
@@ -470,6 +472,7 @@ document.getElementById("legalClose").addEventListener("click",()=>document.getE
     tabs.forEach(function(t){var on=+t.dataset.i===n;t.setAttribute('aria-selected',on?'true':'false');});
     for(var i=1;i<=5;i++){document.getElementById('p'+i).classList.toggle('on',i===n);}
     document.getElementById('stageTitle').textContent=titles[n];
+    document.getElementById('stepName').innerHTML=tabs[n-1].getAttribute('aria-label').replace(/^Step \d: /,'').replace(/&/g,'&amp;');
   }
   tabs.forEach(function(t){t.addEventListener('click',function(){go(+t.dataset.i);});});
   document.getElementById('back').addEventListener('click',function(){go(cur===1?5:cur-1);});
