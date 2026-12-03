@@ -63,6 +63,17 @@ nav .btn{padding:12px 20px;font-size:16px;box-shadow:none}
 .measure .phone img{height:auto;width:100%}
 .tag{display:inline-block;margin-top:16px;background:var(--tint);color:#2c6f16;padding:10px 16px;border-radius:10px;font-size:15px;font-weight:700}
 
+.who{text-align:center}
+.who h2{font-size:clamp(28px,3.6vw,46px)}
+.who .sub{margin:12px auto 0;max-width:52ch;font-size:20px;font-weight:600;color:var(--ink)}
+.trades{list-style:none;margin:24px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.trades li{background:#fff;border:2px solid var(--green);color:var(--ink);font-size:18px;font-weight:800;padding:9px 18px;border-radius:99px}
+.whogrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:34px;text-align:left}
+.whocard{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px 26px 30px;box-shadow:0 14px 34px rgba(20,36,59,.07)}
+.whocard .for{display:inline-block;background:var(--tint);color:#2c6f16;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:6px 12px;border-radius:99px}
+.whocard h3{margin-top:16px;font-size:26px;line-height:1.15}
+.whocard p{margin:12px 0 0;font-size:18px;font-weight:600;line-height:1.5;color:var(--ink)}
+@media(max-width:1100px){.whogrid{grid-template-columns:minmax(0,1fr)}}
 /* cad */
 .cad{background:var(--soft);border:1px solid var(--line);border-radius:28px;padding:clamp(24px,4vw,44px) clamp(20px,4.5vw,56px)}
 .cad h2{font-size:clamp(28px,3.6vw,46px)}
@@ -294,6 +305,19 @@ nav{font-size:17px}
   </div>
 </section>
 </main>
+</div>
+
+<div class="shell">
+<section class="s who" aria-labelledby="whoh">
+  <h2 id="whoh">Made for people who fit.</h2>
+  <p class="sub">FittersIQ helps you organise the whole job, from measuring to the last fitted panel. If you cut, number and fit panels, it is for you.</p>
+  <ul class="trades" aria-label="Trades FittersIQ is made for"><li>Kitchens</li><li>Wardrobes</li><li>Joinery</li><li>Shopfitting</li><li>Furniture making</li><li>Other fitted work</li></ul>
+  <div class="whogrid">
+    <div class="whocard"><span class="for">On site</span><h3>Fitters</h3><p>Scan a panel and see exactly where it goes. Tap Fitted when it is on. No hunting through drawings, no guessing.</p></div>
+    <div class="whocard"><span class="for">In the workshop</span><h3>Carpenters, joiners and small fitting businesses</h3><p>Measure, bring in the drawing, price the job and send the cutting list to your supplier, all in one place.</p></div>
+    <div class="whocard"><span class="for">In the office</span><h3>Whoever runs the job</h3><p>Quote, order and see the job progress as each panel is fitted, without phoning round to ask.</p></div>
+  </div>
+</section>
 </div>
 
 <div class="shell">
